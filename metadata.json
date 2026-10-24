@@ -1,0 +1,6 @@
+{
+  "name": "Mentor Concursos IA",
+  "description": "Plataforma de mentoria e organização inteligente para concursos públicos brasileiros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
